@@ -69,6 +69,7 @@
 - 📧 邮箱：[942233@qq.com](mailto:942233@qq.com)
 - 💬 微信 / 手机：19339990990 —— 扫下方二维码
 - 🌐 在线服务页：[web.tatagogo.com](https://web.tatagogo.com)
+- 🧪 真实测试站点：[配送 H5](https://m.tatagogo.com) · [TaTaCRM](https://crm.tatagogo.com) · [gogo 漫剧](https://j.tatagogo.com) · [GEO 平台](https://geoadmin.tatagogo.com)
 
 <div align="center">
 <img src="https://web.tatagogo.com/img/qrcode-wechat.jpg" alt="微信二维码" width="220">
