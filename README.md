@@ -28,7 +28,7 @@
 
 ## 🚀 精选项目
 
-### 🛵 同城配送 / 跑腿平台 `xiadan-delivery`（即将上线）
+### 🛵 同城配送 / 跑腿平台 [`xiadan-delivery`](https://github.com/curtdk/xiadan-delivery)
 - 三种配送流程：单目的地 / 一取一送 / 多目的地
 - 按目的地区域自动派单、接单数最少优先
 - 骑手端 APP + 用户端 H5 + 管理后台 + 支付/核销/收货码全链路
@@ -40,11 +40,11 @@
 - 统一 CRM + 「等我回话」视图 + 获客漏斗统计 + 内容工厂
 
 ### 🎬 其他方向
-- **AI Agent / 视频自动化**：Codex 驱动的视频任务编排
-- **电商 MCP 工具**：1688 / OZON 爬虫封装成 MCP Server，供 Claude/Cowork 调用
-- **后台模板**：FastAPI + SQLAdmin + RBAC 权限系统
+- **电商 MCP 工具** [`airus-mcp`](https://github.com/curtdk/airus-mcp)：1688 / OZON 爬虫封装成 MCP Server，供 Claude/Cowork 调用
+- **后台模板** [`fastapi-sqladmin-rbac`](https://github.com/curtdk/fastapi-sqladmin-rbac)：FastAPI + SQLAdmin + JWT + RBAC 细粒度权限系统
+- **AI Agent / 视频自动化**：Codex 驱动的视频任务编排（整理中）
 
-> 更多项目整理中，可点下方链接或联系我索取演示。
+> 更多项目整理中，点上方链接看详情，或直接联系我索取演示。
 
 ---
 
